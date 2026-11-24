@@ -1,0 +1,7 @@
+name = "cesar-network-security-portfolio"
+main = ".open-next/worker.js"
+compatibility_date = "2025-01-15"
+compatibility_flags = ["nodejs_compat"]
+assets = { directory = ".open-next/assets", binding = "ASSETS" }
+
+# Configure your Cloudflare account and production domain before deployment.
