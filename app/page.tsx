@@ -337,6 +337,17 @@ export default function Home() {
               For network engineering, infrastructure, security and technical operations
               opportunities, I&apos;d be glad to connect.
             </p>
+            <div style={{ marginTop: "1.2rem", display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+              <a href={`tel:${site.phone}`} style={{ color: "#e2e8f0" }}>
+                <strong>Teléfono:</strong> {site.phone}
+              </a>
+              <a href={`mailto:${site.email}`} style={{ color: "#e2e8f0" }}>
+                <strong>Email:</strong> {site.email}
+              </a>
+              <span style={{ color: "#94a3b8" }}>
+                <strong>Ubicación:</strong> {site.location}
+              </span>
+            </div>
           </div>
           <a className="button button-primary" href={`mailto:${site.email}`}>
             Start a conversation <ArrowUpRight size={17} />
@@ -352,6 +363,3 @@ export default function Home() {
           <span className="contact-location">{site.locationDetail}</span>
         </div>
       </section>
-    </>
-  );
-}
