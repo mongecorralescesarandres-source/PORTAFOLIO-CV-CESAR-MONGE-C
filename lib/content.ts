@@ -361,26 +361,41 @@ export const posts = [
   {
     slug: "greenfield-campus-deployment",
     title: "Lessons from a Greenfield Campus Network Deployment",
-    excerpt:
-      "Key considerations when building enterprise network and security infrastructure from the ground up in a regulated manufacturing environment.",
+    excerpt: "Key considerations when building enterprise network and security infrastructure from the ground up in a regulated manufacturing environment.",
     category: "Network Engineering",
-    readTime: "6 min read"
+    readTime: "6 min read",
+    date: "2025",
+    content: [
+      "Deploying a greenfield campus network requires careful coordination between physical infrastructure, logical design and operational readiness.",
+      "Key focus areas include structured cabling, fiber validation, core and access switching, wireless controllers, security appliances and out-of-band management.",
+      "In regulated manufacturing environments, change control, documentation and production readiness checks are essential before handing over the network."
+    ]
   },
   {
     slug: "noc-operations-best-practices",
     title: "NOC Operations: From Alert to Resolution",
-    excerpt:
-      "Practical perspectives on incident prioritization, escalation and documentation in a service-provider network operations center.",
+    excerpt: "Practical perspectives on incident prioritization, escalation and documentation in a service-provider network operations center.",
     category: "Operations",
-    readTime: "5 min read"
+    readTime: "5 min read",
+    date: "2024",
+    content: [
+      "Effective NOC operations depend on clear prioritization, accurate impact assessment and consistent documentation.",
+      "Every incident should capture timeline, symptoms, affected services, actions taken and final resolution status.",
+      "Collaboration with field teams and engineering groups is critical when working across Metro Ethernet, SDH, IP/MPLS and SD-WAN platforms."
+    ]
   },
   {
     slug: "sd-wan-and-security-integration",
     title: "Integrating SD-WAN with Next-Generation Security",
-    excerpt:
-      "How SD-WAN, Firepower and secure access control work together to deliver resilient and observable enterprise connectivity.",
+    excerpt: "How SD-WAN, Firepower and secure access control work together to deliver resilient and observable enterprise connectivity.",
     category: "Security",
-    readTime: "7 min read"
+    readTime: "7 min read",
+    date: "2025",
+    content: [
+      "Modern enterprise networks require both agile connectivity and strong security controls.",
+      "SD-WAN provides intelligent path selection and simplified branch connectivity, while next-generation firewalls and secure access platforms protect the traffic.",
+      "Integrating Cisco SD-WAN with Firepower, identity services and monitoring tools creates a more observable and controllable architecture."
+    ]
   }
 ];
 
