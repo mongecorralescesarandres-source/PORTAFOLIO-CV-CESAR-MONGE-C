@@ -19,7 +19,8 @@ import {
   projects,
   skillGroups,
   education,
-  about
+  about,
+  allCertificates
 } from "@/lib/content";
 import { site } from "@/lib/site";
 
