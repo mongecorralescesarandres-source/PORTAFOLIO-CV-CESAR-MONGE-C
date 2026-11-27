@@ -1,169 +1,400 @@
+import { site } from "./site";
+
 export const experience = [
   {
-    period: "2025 — Present",
-    role: "Network Infrastructure & Security Engineer",
-    company: "Enterprise infrastructure projects",
+    role: "Campus Senior Engineer | Network Infrastructure & Security",
+    company: "Johnson & Johnson MedTech Costa Rica",
     location: "Costa Rica",
+    period: "June 2025 – Present",
     summary:
-      "Supporting enterprise network infrastructure delivery, implementation, validation and operational readiness across campus and data-center environments.",
+      "Participated in the end-to-end greenfield deployment and implementation of the enterprise network infrastructure for Johnson & Johnson MedTech Costa Rica across three major sites (3024, 3163 and 3122). Involved physical deployment, installation, configuration, integration, testing and commissioning of a complete Cisco-based platform with more than 200 network and security devices.",
     highlights: [
-      "Supported switching, routing, wireless and security infrastructure activities in enterprise environments.",
-      "Coordinated implementation work involving Cisco Catalyst, Nexus, wireless and firewall platforms.",
-      "Contributed to fiber-optic validation, structured cabling, equipment staging and infrastructure documentation.",
-      "Performed operational checks and troubleshooting while following change-control and maintenance procedures."
+      "End-to-end installation, configuration and commissioning of enterprise network equipment across multiple campus sites",
+      "Deployment, configuration and integration of Cisco Firepower security appliances and perimeter security infrastructure",
+      "Implementation of Cisco Wireless LAN Controllers (WLC 9800 Series) and enterprise wireless infrastructure",
+      "Deployment and configuration of Cisco SD-WAN routers (including C8500) for enterprise connectivity",
+      "Implementation of Cisco Catalyst and Nexus switching platforms across access, distribution and core layers",
+      "Deployment and integration of Opengear console servers for out-of-band management",
+      "Structured cabling, fiber-optic and copper connectivity, rack integration and infrastructure validation",
+      "Technical support and network integration for medical device manufacturing systems and OT connectivity",
+      "Network connectivity, troubleshooting and support for CCTV / video surveillance systems",
+      "Technical diagnostics, incident resolution, connectivity validation and production readiness"
     ],
-    technologies: ["Cisco", "Catalyst", "Nexus", "Wireless", "Fiber Optics", "Network Operations"]
+    technologies: [
+      "Cisco Firepower",
+      "Cisco Catalyst",
+      "Cisco Nexus",
+      "Cisco WLC 9800",
+      "Cisco SD-WAN",
+      "Cisco C8500",
+      "Opengear",
+      "Fiber Optics",
+      "LAN/WAN",
+      "CCTV"
+    ]
   },
   {
-    period: "Oct 2013 — Mar 2022",
-    role: "NOC / Network Operations Specialist",
-    company: "ITS — RACSA Network Operations",
-    location: "Costa Rica",
+    role: "Electrical & Telecommunications Infrastructure Technician | Cellular Site Power Systems & O&M",
+    company: "OFG Costa Rica – Claro Costa Rica",
+    location: "Heredia, Costa Rica",
+    period: "August 2024 – February 2025",
     summary:
-      "More than eight years supporting network operations, service availability and troubleshooting in telecommunications environments.",
+      "24/7 technical support for electrical and telecommunications infrastructure incidents affecting cellular radio base stations, with emergency response under SLA requirements.",
     highlights: [
-      "Monitored and troubleshot enterprise and carrier network services in a NOC environment.",
-      "Worked with Metro Ethernet, SDH, SD-WAN and IP/MPLS technologies.",
-      "Performed incident analysis, escalation, service restoration and technical documentation.",
-      "Collaborated with field teams and engineering groups to resolve connectivity and transport incidents."
+      "24/7 incident management and emergency dispatches according to Service Level Agreements",
+      "Emergency deployment and operation of portable diesel generators during utility outages",
+      "Diagnosis and maintenance of rectifiers, DC power systems, electrical panels and backup battery systems",
+      "Support for air conditioning and environmental systems serving telecommunications equipment rooms",
+      "Coordination with electric utility company and preparation of technical incident reports",
+      "Compliance with electrical safety procedures and operational protocols"
     ],
-    technologies: ["NOC", "Metro Ethernet", "SDH", "SD-WAN", "IP/MPLS", "Cisco", "Juniper"]
+    technologies: [
+      "DC Power Systems",
+      "Rectifiers",
+      "Diesel Generators",
+      "Battery Backup",
+      "Telecommunications Power",
+      "SLA Operations"
+    ]
   },
   {
-    period: "Earlier career",
-    role: "Telecommunications & Field Network Technician",
-    company: "Telecommunications projects",
-    location: "Costa Rica",
+    role: "Telecommunications Field Technician | Ericsson RAN & Radio Access Network Specialist",
+    company: "STT Group Costa Rica – Claro Costa Rica",
+    location: "San José, Costa Rica",
+    period: "November 2023 – July 2024 | November 2009 – March 2012",
     summary:
-      "Field and technical support across cellular, wireless, fiber-optic and fixed-access environments.",
+      "Preventive and corrective maintenance of cellular Radio Base Stations and Ericsson mobile network infrastructure. Tower climbing, RF infrastructure and electromechanical systems support.",
     highlights: [
-      "Supported cellular-site and telecommunications infrastructure activities.",
-      "Worked with fiber optics, wireless links and FTTH access technologies.",
-      "Performed field troubleshooting, equipment checks and service documentation."
+      "Preventive and corrective maintenance of GSM, UMTS and LTE radio base stations",
+      "Hands-on experience with Ericsson RBS 6000/6601/6602, Baseband 5216/6630/6648 and AIR units",
+      "Installation, alignment and maintenance of cellular antennas, RF cables, jumpers and feeders",
+      "Support for transmission using Fiber Optics, Microwave, IP/MPLS and Ethernet",
+      "Maintenance of DC power distribution, rectifiers and backup battery systems",
+      "Tower climbing and working-at-heights activities under established safety procedures",
+      "Certified Competent Rigger – Telecommunications and Electrical Risk certifications"
     ],
-    technologies: ["LTE", "2G/3G/4G", "Fiber Optics", "FTTH", "Wireless", "GPON"]
+    technologies: [
+      "Ericsson RAN",
+      "RBS 6000",
+      "Baseband Units",
+      "AIR Antennas",
+      "MINI-LINK",
+      "Fiber Optics",
+      "Microwave",
+      "DC Power"
+    ]
+  },
+  {
+    role: "Network Technician & NOC Operator | Network Infrastructure & Service Provider Operations",
+    company: "ITS InfoCom – RACSA (Outsourcing)",
+    location: "San José, Costa Rica",
+    period: "October 2013 – March 2022",
+    summary:
+      "Monitoring, administration, troubleshooting and incident resolution across RACSA’s national telecommunications infrastructure. Support for government and enterprise customers and municipal CCTV projects.",
+    highlights: [
+      "NOC operations for Metro Ethernet, SDH, SONET, SD-WAN and IP/MPLS platforms",
+      "Administration of core, aggregation and access network infrastructure",
+      "Technical support for strategic institutional customers (TSE, ARESEP, Ministerio de Justicia, MOPT, Banco Nacional, Banco Popular, Migración y Extranjería)",
+      "Coordination and technical support for municipal CCTV projects (Coronado, Moravia, Grecia, Naranjo)",
+      "Incident, Problem and Change Management following ITIL best practices",
+      "Preparation of technical reports, incident documentation and operational records",
+      "Preventive and corrective maintenance of enterprise and service provider networks"
+    ],
+    technologies: [
+      "Metro Ethernet",
+      "SDH / SONET",
+      "IP/MPLS",
+      "SD-WAN",
+      "Layer 2 / Layer 3",
+      "NOC Operations",
+      "ITIL",
+      "CCTV Networks"
+    ]
+  },
+  {
+    role: "Telecommunications Field Engineer | Tower Climber | Drive Test & RF Optimization Technician",
+    company: "Link Consulting Services – Huawei Costa Rica",
+    location: "Costa Rica",
+    period: "Field operations (nationwide)",
+    summary:
+      "Nationwide RF measurements, drive tests and network optimization for 2G, 3G and 4G LTE mobile networks. Hands-on experience with Huawei RAN infrastructure and tower operations.",
+    highlights: [
+      "Nationwide drive test and RF measurements (RSSI, RSRP, RSRQ, SINR, Ec/No)",
+      "Coverage evaluation, interference analysis and optimization support",
+      "Experience with Huawei BTS3900/DBS3900/BTS5900, BBU3900/3910/5900 and RRU families",
+      "Antenna installation, azimuth and tilt adjustments",
+      "Installation and maintenance of RF jumpers, feeders, fiber optics and grounding systems",
+      "Support for transmission infrastructure (Fiber, SDH, SONET, IP/MPLS, Microwave)",
+      "Technical documentation and field activity reporting"
+    ],
+    technologies: [
+      "Huawei RAN",
+      "BTS3900 / DBS5900",
+      "BBU / RRU",
+      "Drive Test",
+      "RF Optimization",
+      "2G / 3G / 4G LTE",
+      "Tower Climbing"
+    ]
   }
 ];
 
 export const certifications = [
-  { name: "Cisco CCNP Enterprise", detail: "Enterprise routing and switching — 2026", group: "Cisco" },
-  { name: "Cisco CCNP Security", detail: "Security — 2023", group: "Cisco" },
-  { name: "Cisco CCNA", detail: "Networking — 2018", group: "Cisco" },
-  { name: "Cisco Enterprise Core Technologies", detail: "ENCOR 350-401", group: "Cisco" },
-  { name: "Implementing Cisco SD-WAN Solutions", detail: "SD-WAN technical training", group: "Cisco" },
-  { name: "Cisco Security Core / Firepower", detail: "Security technologies and firewall training", group: "Cisco" },
-  { name: "JNCIA", detail: "Juniper Networks", group: "Juniper" },
-  { name: "Nokia NSR1", detail: "Nokia routing", group: "Nokia" },
-  { name: "ITIL 4", detail: "IT service management — 2020", group: "Professional" },
-  { name: "Scrum Foundation", detail: "CertiProf", group: "Professional" },
-  { name: "Lean Six Sigma White Belt", detail: "Process improvement", group: "Professional" },
-  { name: "ICSI-CNSS", detail: "Network security training", group: "Security" }
+  { name: "CCNP Routing & Switching", detail: "Cisco Certified Network Professional", group: "Cisco" },
+  { name: "CCNP Enterprise", detail: "Cisco Certified Network Professional – Enterprise", group: "Cisco" },
+  { name: "CCNP Security", detail: "Cisco Certified Network Professional – Security", group: "Cisco" },
+  { name: "CCNA Routing and Switching", detail: "Cisco Certified Network Associate", group: "Cisco" },
+  { name: "Cisco Certified Specialist – Securing Networks with Cisco Firewalls", detail: "Firepower / NGFW", group: "Cisco" },
+  { name: "Cisco Certified Specialist – Enterprise Advanced Infrastructure Implementation", detail: "Advanced Infrastructure", group: "Cisco" },
+  { name: "Cisco Certified Specialist – Security Core", detail: "Security Core Technologies", group: "Cisco" },
+  { name: "Certified Cisco Meraki Solutions (ECMS)", detail: "Meraki Solutions Specialist", group: "Cisco" },
+  { name: "Nokia Certified Network Routing Specialist I (NRS I)", detail: "Nokia / Alcatel-Lucent", group: "Nokia" },
+  { name: "Juniper Enterprise Routing and Switching – JNCIA-Junos", detail: "Juniper Networks Certified Associate", group: "Juniper" },
+  { name: "ITIL v4", detail: "IT Service Management", group: "ITIL" },
+  { name: "Certiprof Cybersecurity Awareness Professional (CAPC)", detail: "Cybersecurity Awareness", group: "Certiprof" },
+  { name: "Certiprof Cybersecurity Foundation Professional (CSFPC)", detail: "Cybersecurity Foundation", group: "Certiprof" },
+  { name: "Certiprof Remote Work Professional (RWPC)", detail: "Remote Work", group: "Certiprof" },
+  { name: "Certiprof Business Intelligence Foundation (BIFPC)", detail: "Business Intelligence", group: "Certiprof" },
+  { name: "Certiprof Lean Six Sigma White Belt (LSSWBPC)", detail: "Lean Six Sigma", group: "Certiprof" },
+  { name: "Certiprof Scrum Foundation Professional (SFPC)", detail: "Scrum / Agile", group: "Certiprof" },
+  { name: "Rigger Telecom Competent", detail: "Telecommunications Rigger", group: "Safety" },
+  { name: "Persona Autorizada Riesgo Eléctrico", detail: "Electrical Risk Authorization", group: "Safety" },
+  { name: "Persona Competente Trabajo de Alturas", detail: "Working at Heights", group: "Safety" },
+  { name: "Seguridad Eléctrica LOTOTO", detail: "Lockout / Tagout", group: "Safety" },
+  { name: "Primeros Auxilios & RCP", detail: "First Aid & CPR", group: "Safety" },
+  { name: "Manejo de Extintores", detail: "Fire Extinguisher Handling", group: "Safety" },
+  { name: "Trabajo en Alturas – Escaleras, Cuerdas y Nudos", detail: "Heights, Ropes & Knots", group: "Safety" }
 ];
 
 export const skillGroups = [
-  { title: "Network Engineering", items: ["Routing & Switching", "BGP", "OSPF", "EIGRP", "MPLS", "Metro Ethernet", "SDH", "IP/MPLS", "GPON", "VLANs", "QoS"] },
-  { title: "Security & Connectivity", items: ["Network Security", "Firewall Concepts", "VPN", "ACLs", "Security Policies", "Network Hardening", "Segmentation", "Troubleshooting"] },
-  { title: "Platforms & Vendors", items: ["Cisco", "Juniper", "Huawei", "Nokia", "Fortinet", "Palo Alto"] },
-  { title: "Cloud & Automation", items: ["Cloud Networking", "AWS", "Azure", "Python", "Ansible", "Terraform", "Linux", "Automation"] }
+  {
+    title: "Network Engineering & Infrastructure",
+    items: [
+      "Routing & Switching (L2/L3)",
+      "OSPF, EIGRP, RIPv2, eBGP",
+      "MPLS, GRE, QoS, PPPoE",
+      "SD-WAN Deployment & Operations",
+      "Metro Ethernet / L2-L3 Transport",
+      "IPv4 / IPv6 Addressing & Subnetting",
+      "Cisco Catalyst & Nexus",
+      "Juniper, Huawei, Nokia",
+      "Cisco DNA Center / SD-Access",
+      "WLC & Access Points"
+    ]
+  },
+  {
+    title: "Network Security & Cybersecurity",
+    items: [
+      "Cisco Firepower (9300 / 2140)",
+      "Cisco ASA & FMC",
+      "Cisco ISE, ACS, TrustSec",
+      "Meraki Firewall & Umbrella",
+      "SIEM, IPS, UTM, NGFW",
+      "Stealthwatch & ThousandEyes",
+      "Check Point, Palo Alto, FortiGate",
+      "Zscaler",
+      "Vulnerability & Risk Management",
+      "Secure Cloud Environments"
+    ]
+  },
+  {
+    title: "Telecommunications & Connectivity",
+    items: [
+      "IP/MPLS & SD-WAN",
+      "SDH / SONET Transport",
+      "Fiber Optics & GPON / FTTH",
+      "Wireless & Radio Communications",
+      "Cellular: 2G / 3G / 4G LTE",
+      "Drive Test & RF Optimization",
+      "Ericsson & Huawei RAN",
+      "Microwave Transmission",
+      "Optical Fiber Testing & Certification",
+      "CCTV / IP Video Surveillance"
+    ]
+  },
+  {
+    title: "Operations, ITSM & Soft Skills",
+    items: [
+      "NOC Operations (24/7)",
+      "Incident / Problem / Change Mgmt (ITIL)",
+      "Availability & Capacity Management",
+      "Service Desk Operations",
+      "Agile / Scrum / Lean Six Sigma",
+      "Technical Documentation",
+      "Cross-functional Collaboration",
+      "Field Operations & Tower Climbing",
+      "Electrical & Electromechanical Systems",
+      "Continuous Learning & Adaptability"
+    ]
+  }
+];
+
+export const education = [
+  {
+    institution: "Instituto Tecnológico de Costa Rica",
+    degree: "Telematics Technician",
+    period: ""
+  },
+  {
+    institution: "Colegio de Naranjo",
+    degree: "High School Diploma",
+    period: ""
+  },
+  {
+    institution: "Cisco Networking Academy",
+    degree: "CCNA & CCNP Training",
+    period: ""
+  },
+  {
+    institution: "Discovery Language Academy",
+    degree: "English Program (Currently Studying)",
+    period: ""
+  }
+];
+
+export const additionalTraining = [
+  "LACNIC Network Security (2019)",
+  "IPv6 Basic (2018)",
+  "Network Management (2020)",
+  "Cisco IoT (2020)",
+  "Cisco Cybersecurity (2020)",
+  "ISACA Risk Management (2020)",
+  "Risk IT Framework (2020)",
+  "McAfee MVISION Cloud (2019)",
+  "Schneider Electric Data Center Efficiency (2020)",
+  "DFIR Fundamentals and Autopsy Training",
+  "Machine Learning with Python",
+  "Cambium Networks PTP/PMP Design",
+  "Cisco CCNP Security 300-730 SVPN Training"
 ];
 
 export const projects = [
   {
     number: "01",
-    category: "Enterprise Networking",
-    title: "Enterprise campus & data-center infrastructure",
-    description:
-      "Implementation support for a multi-building enterprise environment, including switching, wireless, routing, fiber connectivity and infrastructure readiness.",
-    outcomes: [
-      "Supported deployment and validation activities across MDF and IDF environments.",
-      "Worked with Cisco Catalyst and Nexus switching platforms.",
-      "Contributed to fiber testing, equipment staging, labeling and operational handover."
+    title: "Johnson & Johnson MedTech – Greenfield Campus Network",
+    summary:
+      "End-to-end greenfield deployment of enterprise network and security infrastructure across three MedTech campus sites in Costa Rica, involving more than 200 Cisco network and security devices.",
+    impact:
+      "Established a comprehensive enterprise networking platform supporting corporate IT, medical manufacturing operations and security systems in a highly specialized environment.",
+    technologies: [
+      "Cisco Firepower",
+      "Catalyst / Nexus",
+      "SD-WAN",
+      "WLC 9800",
+      "Opengear",
+      "Fiber Optics"
     ],
-    stack: ["Cisco Catalyst", "Cisco Nexus", "Wireless LAN", "Fiber Optics", "Layer 2/3"],
-    note: "Client and site details intentionally generalized for confidentiality."
+    links: [
+      {
+        label: "Procomer – Specialized Employment",
+        url: "https://www.linkedin.com/posts/procomer_empleo-especializado-y-desarrollo-a-m%C3%A1s-activity-7525996384882192386-6Ibo"
+      },
+      {
+        label: "Procomer – Plant Inauguration",
+        url: "https://www.linkedin.com/posts/procomer_johnson-johnson-medtech-inaugur%C3%B3-su-planta-activity-7525698349115699201-0vxZ"
+      }
+    ]
   },
   {
     number: "02",
-    category: "Network Operations",
-    title: "Carrier and enterprise network service assurance",
-    description:
-      "NOC operations and incident management for telecommunications services, with a focus on availability, troubleshooting and service restoration.",
-    outcomes: [
-      "Investigated connectivity and transport incidents.",
-      "Worked across Metro Ethernet, SDH, SD-WAN and IP/MPLS services.",
-      "Documented findings, escalations and service-restoration activities."
-    ],
-    stack: ["NOC", "Metro Ethernet", "SDH", "SD-WAN", "IP/MPLS"]
+    title: "RACSA / ITS InfoCom – National Carrier & Government Networks",
+    summary:
+      "Long-term NOC and network operations support for Costa Rica’s national telecommunications infrastructure and strategic government/enterprise customers.",
+    impact:
+      "Ensured availability and performance of Metro Ethernet, SDH/SONET, IP/MPLS and SD-WAN services for critical public institutions and banking customers.",
+    technologies: [
+      "Metro Ethernet",
+      "IP/MPLS",
+      "SDH/SONET",
+      "SD-WAN",
+      "ITIL",
+      "NOC"
+    ]
   },
   {
     number: "03",
-    category: "Infrastructure Validation",
-    title: "Fiber-optic testing & infrastructure validation",
-    description:
-      "Technical validation of fiber paths and physical connectivity as part of enterprise infrastructure readiness and troubleshooting.",
-    outcomes: [
-      "Supported optical testing and link validation workflows.",
-      "Collaborated with field teams to investigate out-of-parameter results.",
-      "Recorded test evidence and technical findings for remediation."
-    ],
-    stack: ["OTDR", "Optical Power Meter", "VFL", "OS2 Fiber", "Documentation"]
+    title: "Municipal CCTV & Video Surveillance Networks",
+    summary:
+      "Technical support, coordination and network integration for municipal video surveillance projects in Coronado, Moravia, Grecia and Naranjo.",
+    impact:
+      "Supported IP-based CCTV infrastructure connectivity, VLAN segmentation and secure remote monitoring for public safety initiatives.",
+    technologies: [
+      "IP Cameras",
+      "NVR / VMS",
+      "PoE",
+      "VLAN",
+      "Fiber / Copper",
+      "Network Security"
+    ]
   },
   {
     number: "04",
-    category: "Network Engineering Lab",
-    title: "Routing, switching & security lab environment",
-    description:
-      "A continuous learning environment for validating network concepts, configurations, operational procedures and troubleshooting scenarios.",
-    outcomes: [
-      "Practice enterprise routing and switching concepts.",
-      "Explore network security, segmentation and VPN scenarios.",
-      "Document repeatable labs and lessons learned."
-    ],
-    stack: ["Cisco", "EVE-NG", "Linux", "Routing", "Security"]
+    title: "Nationwide RF Drive Test & Optimization (Huawei)",
+    summary:
+      "Field RF measurements, drive testing and optimization support for 2G/3G/4G LTE networks across Costa Rica using Huawei RAN platforms.",
+    impact:
+      "Contributed to coverage improvement, interference analysis and performance optimization of mobile radio access networks.",
+    technologies: [
+      "Drive Test",
+      "Huawei RAN",
+      "RSRP / SINR",
+      "RF Optimization",
+      "2G/3G/4G"
+    ]
   }
 ];
 
+export const featuredProject = projects[0];
+
 export const posts = [
   {
-    slug: "sd-wan-maintenance-planning",
-    category: "SD-WAN",
-    date: "2026-11-24",
-    readTime: "6 min read",
-    title: "Planning a controlled Cisco SD-WAN software maintenance",
-    excerpt: "A practical framework for preparation, validation, change control and post-maintenance evidence in a Cisco SD-WAN environment.",
-    content: [
-      "Software maintenance in a production SD-WAN environment should begin with a clear understanding of the device personality, controller mode, software compatibility and the approved upgrade or downgrade path.",
-      "Before the change, capture the current software version, device inventory, control connections, tunnel status, routing state and relevant alarms. Confirm image integrity and available storage, and review the vendor-supported procedure for the exact platform and release.",
-      "During the maintenance window, follow the approved sequence and avoid substituting generic IOS XE installation commands for platform-specific SD-WAN workflows. Keep a timestamped record of each milestone.",
-      "After the change, validate software state, control connections, BFD sessions, routing, service reachability, monitoring and alarms. Compare the evidence with the pre-change baseline and document any deviation."
-    ]
+    slug: "greenfield-campus-deployment",
+    title: "Lessons from a Greenfield Campus Network Deployment",
+    excerpt:
+      "Key considerations when building enterprise network and security infrastructure from the ground up in a regulated manufacturing environment.",
+    category: "Network Engineering",
+    readTime: "6 min read"
   },
   {
-    slug: "fiber-optic-link-validation",
-    category: "Fiber Optics",
-    date: "2026-11-24",
-    readTime: "5 min read",
-    title: "A field engineer’s checklist for fiber-optic link validation",
-    excerpt: "How to structure physical-layer checks, optical measurements, documentation and escalation.",
-    content: [
-      "Fiber troubleshooting is most effective when the physical path, expected optics and acceptance criteria are known before testing begins.",
-      "Start by confirming the fiber type, connector type, polarity, wavelength, transceiver specifications and expected link budget. Inspect and clean connectors using the approved process before reconnecting.",
-      "Use the appropriate test equipment for the question being investigated. An optical power meter helps verify received power, while an OTDR can help characterize events along a fiber path. A visual fault locator can support continuity checks on suitable links.",
-      "Record test conditions, equipment identification, reference method, measured values and the exact link endpoints. Escalate results against the project’s documented acceptance thresholds rather than relying on assumptions."
-    ]
+    slug: "noc-operations-best-practices",
+    title: "NOC Operations: From Alert to Resolution",
+    excerpt:
+      "Practical perspectives on incident prioritization, escalation and documentation in a service-provider network operations center.",
+    category: "Operations",
+    readTime: "5 min read"
   },
   {
-    slug: "noc-incident-documentation",
-    category: "NOC Operations",
-    date: "2026-11-24",
-    readTime: "4 min read",
-    title: "Writing better NOC incident records",
-    excerpt: "A repeatable structure for incident timelines, technical evidence, impact and service restoration.",
-    content: [
-      "A useful NOC record should allow another engineer to understand what happened, what was checked, what changed and why the incident was considered resolved.",
-      "Separate customer impact from technical symptoms. Include timestamps with a consistent timezone, affected services, device identifiers appropriate to the audience and the first known point of failure.",
-      "Document observations before conclusions. Record commands or monitoring evidence where policy permits, and distinguish confirmed facts from hypotheses.",
-      "Close with the restoration evidence, remaining risks, follow-up actions and any knowledge-base update required."
-    ]
+    slug: "sd-wan-and-security-integration",
+    title: "Integrating SD-WAN with Next-Generation Security",
+    excerpt:
+      "How SD-WAN, Firepower and secure access control work together to deliver resilient and observable enterprise connectivity.",
+    category: "Security",
+    readTime: "7 min read"
   }
 ];
+
+export const achievements = [
+  "20+ years of hands-on experience in telecommunications and network engineering",
+  "Greenfield deployment of 200+ Cisco devices for Johnson & Johnson MedTech Costa Rica",
+  "Extensive NOC experience supporting national carrier and government networks",
+  "Multiple professional Cisco certifications (CCNP Enterprise, CCNP Security, Specialists)",
+  "Field expertise in tower climbing, RF optimization and cellular site O&M",
+  "Strong foundation in ITIL, Agile/Scrum and continuous improvement methodologies"
+];
+
+export const about = {
+  intro:
+    "I’m a telecommunications and network professional focused on keeping complex infrastructures connected, observable and dependable.",
+  body: [
+    "My background combines hands-on field experience, NOC operations and enterprise network implementation. Over the years I have worked across carrier and enterprise environments, supporting technologies from fiber access and transport networks to modern routing, switching and SD-WAN platforms.",
+    "I bring an operations-first mindset: understand the impact, validate the evidence, follow controlled processes and document outcomes clearly.",
+    "More than 20 years of experience in networks and information security, with solid technical knowledge. Above all, I am a person with willpower, sense of justice, altruism and cordiality.",
+    "Experience in global projects around the world, participating in operation, support, implementation, design and process improvement activities, applying best practices focused on high availability, scalability and security."
+  ],
+  stats: [
+    { value: "20+", label: "Years in technology" },
+    { value: "24/7", label: "Operations mindset" },
+    { value: "L2/L3", label: "Network technologies" },
+    { value: "Global", label: "Career outlook" }
+  ]
+};
