@@ -141,7 +141,38 @@ export default function Home() {
           ))}
         </div>
       </section>
-
+{/* ALL CERTIFICATES */}
+      <section id="all-certificates" className="section section-muted">
+        <div className="container">
+          <SectionHeading
+            eyebrow="CERTIFICADOS Y DOCUMENTOS"
+            title="Todos los certificados"
+            description="Lista completa de títulos, certificaciones y documentos de respaldo."
+          />
+          <div className="cert-grid" style={{ marginTop: "2rem" }}>
+            {allCertificates.map((file) => (
+              <a
+                key={file}
+                href={`/certificates/${encodeURIComponent(file)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cert-card"
+                style={{ textDecoration: "none", color: "inherit" }}
+              >
+                <BadgeCheck size={19} />
+                <div>
+                  <strong style={{ fontSize: "0.95rem", lineHeight: 1.3 }}>
+                    {file.replace(/\.pdf$/i, "").replace(/[-_]/g, " ")}
+                  </strong>
+                  <span style={{ display: "block", marginTop: "6px", color: "#38bdf8", fontSize: "0.85rem" }}>
+                    Ver / Descargar
+                  </span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
       {/* SKILLS */}
       <section id="skills" className="section section-muted">
         <div className="container">
