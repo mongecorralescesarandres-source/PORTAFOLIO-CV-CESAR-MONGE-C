@@ -3,6 +3,7 @@ export const site = {
   shortName: "César Monge",
   role: "Network & Security Engineer | Campus Senior Engineer",
   title: "Network Infrastructure & Security",
+  availability: "Open to international opportunities",
   description:
     "Network & Security Engineer with 20+ years of experience in telecommunications, enterprise networking, cybersecurity and field operations. Specialized in Cisco infrastructure, SD-WAN, IP/MPLS, NOC operations and high-availability network design.",
   email: "mongecorralescesarandres@yahoo.es",
