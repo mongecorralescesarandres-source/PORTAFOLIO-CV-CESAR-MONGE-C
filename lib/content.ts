@@ -271,12 +271,17 @@ export const additionalTraining = [
 export const projects = [
   {
     number: "01",
+    category: "Enterprise Networking",
     title: "Johnson & Johnson MedTech – Greenfield Campus Network",
-    summary:
+    description:
       "End-to-end greenfield deployment of enterprise network and security infrastructure across three MedTech campus sites in Costa Rica, involving more than 200 Cisco network and security devices.",
-    impact:
-      "Established a comprehensive enterprise networking platform supporting corporate IT, medical manufacturing operations and security systems in a highly specialized environment.",
-    technologies: [
+    outcomes: [
+      "Deployed and commissioned 200+ Cisco network and security devices",
+      "Implemented Firepower, Catalyst, Nexus, SD-WAN and WLC 9800 platforms",
+      "Supported manufacturing OT connectivity and CCTV infrastructure",
+      "Delivered production-ready campus network across three sites"
+    ],
+    stack: [
       "Cisco Firepower",
       "Catalyst / Nexus",
       "SD-WAN",
@@ -284,25 +289,21 @@ export const projects = [
       "Opengear",
       "Fiber Optics"
     ],
-    links: [
-      {
-        label: "Procomer – Specialized Employment",
-        url: "https://www.linkedin.com/posts/procomer_empleo-especializado-y-desarrollo-a-m%C3%A1s-activity-7525996384882192386-6Ibo"
-      },
-      {
-        label: "Procomer – Plant Inauguration",
-        url: "https://www.linkedin.com/posts/procomer_johnson-johnson-medtech-inaugur%C3%B3-su-planta-activity-7525698349115699201-0vxZ"
-      }
-    ]
+    note: "Client details partially generalized for confidentiality."
   },
   {
     number: "02",
+    category: "Network Operations",
     title: "RACSA / ITS InfoCom – National Carrier & Government Networks",
-    summary:
-      "Long-term NOC and network operations support for Costa Rica’s national telecommunications infrastructure and strategic government/enterprise customers.",
-    impact:
-      "Ensured availability and performance of Metro Ethernet, SDH/SONET, IP/MPLS and SD-WAN services for critical public institutions and banking customers.",
-    technologies: [
+    description:
+      "Long-term NOC and network operations support for Costa Rica’s national telecommunications infrastructure and strategic government and enterprise customers.",
+    outcomes: [
+      "Supported Metro Ethernet, SDH/SONET, IP/MPLS and SD-WAN services",
+      "Managed incidents for critical public institutions and banks",
+      "Applied ITIL practices for incident, problem and change management",
+      "Coordinated municipal CCTV network projects"
+    ],
+    stack: [
       "Metro Ethernet",
       "IP/MPLS",
       "SDH/SONET",
@@ -313,12 +314,17 @@ export const projects = [
   },
   {
     number: "03",
+    category: "Physical Security",
     title: "Municipal CCTV & Video Surveillance Networks",
-    summary:
+    description:
       "Technical support, coordination and network integration for municipal video surveillance projects in Coronado, Moravia, Grecia and Naranjo.",
-    impact:
-      "Supported IP-based CCTV infrastructure connectivity, VLAN segmentation and secure remote monitoring for public safety initiatives.",
-    technologies: [
+    outcomes: [
+      "Supported IP-based CCTV infrastructure connectivity",
+      "Implemented VLAN segmentation and secure remote monitoring",
+      "Coordinated field teams and institutional stakeholders",
+      "Ensured operational continuity of public safety systems"
+    ],
+    stack: [
       "IP Cameras",
       "NVR / VMS",
       "PoE",
@@ -329,12 +335,17 @@ export const projects = [
   },
   {
     number: "04",
+    category: "RF & Field Engineering",
     title: "Nationwide RF Drive Test & Optimization (Huawei)",
-    summary:
+    description:
       "Field RF measurements, drive testing and optimization support for 2G/3G/4G LTE networks across Costa Rica using Huawei RAN platforms.",
-    impact:
-      "Contributed to coverage improvement, interference analysis and performance optimization of mobile radio access networks.",
-    technologies: [
+    outcomes: [
+      "Performed nationwide drive tests and RF measurements",
+      "Analyzed RSRP, SINR and coverage indicators",
+      "Supported antenna adjustments and optimization activities",
+      "Documented field results for network performance improvement"
+    ],
+    stack: [
       "Drive Test",
       "Huawei RAN",
       "RSRP / SINR",
