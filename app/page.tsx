@@ -363,3 +363,6 @@ export default function Home() {
           <span className="contact-location">{site.locationDetail}</span>
         </div>
       </section>
+</>
+  );
+}
