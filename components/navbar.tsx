@@ -20,7 +20,9 @@ export function Navbar() {
         <div className="desktop-links">
           {links.map(([label, href]) => <Link key={label} href={href}>{label}</Link>)}
         </div>
-        <Link href="#contact" className="nav-cta">Let&apos;s talk <ArrowUpRight size={15}/></Link>
+        <Link href="#contact" className="nav-cta" style={{ borderColor: "#00e676", color: "#00e676" }}>
+          CONTACT ME <ArrowUpRight size={15}/>
+        </Link>
         <button className="mobile-toggle" onClick={() => setOpen(!open)} aria-label="Toggle navigation" aria-expanded={open}>
           {open ? <X/> : <Menu/>}
         </button>
